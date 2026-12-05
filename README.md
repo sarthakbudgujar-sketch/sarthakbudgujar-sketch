@@ -7,17 +7,17 @@ I turn funnel, retention, and operational data into **PRDs, prioritized roadmaps
 
 ---
 
-## Featured Product & Analytics Work
+## Featured Product & Analytics Repos
 
-| Project | Focus | Stack |
+| Project | Focus & Product Artifacts | Stack |
 | :--- | :--- | :--- |
 | **[Customer Churn Diagnostics & Retention Simulator](https://github.com/sarthakbudgujar-sketch/customer-churn-analysis)** | Cohort churn diagnosis, what-if ARR retention simulator, RICE backlog & A/B test spec | Python, Streamlit, Pandas, NumPy, Plotly |
-| **E-commerce Funnel & Cart Recovery** *(Case Study)* | Diagnosed 2.76M+ Retail Rocket events (`2.35%` view-to-cart, `0.71%` end-to-end conversion) → Figma wireframes + 3-epic Jira backlog | BigQuery SQL, Power BI, Figma, Jira |
-| **Online Grocery Repeat-Purchase Analytics** *(Case Study)* | Segmented 33.8M+ Instacart records (`~59%` reorder rate) → replenishment-nudge wireframes & retention KPIs | SQL, Python, Power BI, Figma |
+| **[E-commerce Funnel & Cart Recovery](https://github.com/sarthakbudgujar-sketch/ecommerce-funnel-cart-recovery)** | 1-page PRD, BigQuery SQL (2.76M+ Retail Rocket events), 9-story Jira CSV backlog & A/B sample-size simulator | BigQuery SQL, Python, Streamlit, Figma, Jira |
+| **[Online Grocery Replenishment & Retention Engine](https://github.com/sarthakbudgujar-sketch/grocery-reorder-retention)** | 1-page PRD, SQL cadence queries (33.8M+ Instacart records), RICE roadmap & replenishment-nudge ROI simulator | SQL, Python, Streamlit, Plotly, Figma |
 
 ---
 
-## Core Toolkit
-- **Product & Strategy:** Funnel Optimization, Retention & Cohort Analysis, RICE Prioritization, A/B Experiment Design, User Stories & Acceptance Criteria, Wireframing (`Figma`, `Jira`)
-- **Data & Prototyping:** `SQL`, `BigQuery`, `Python (Pandas, NumPy)`, `Power BI`, `Tableau`, `Streamlit`, `Excel`
-- **Operations & Consulting:** Airport Operations SLA Tracking (`AAI`), B2B2C Funnel & WhatsApp Workflow Design (`VicharGo Consulting`)
+## Core Product Toolkit
+- **Product & Strategy:** PRDs, User Stories & Acceptance Criteria, RICE Prioritization, A/B Experiment Design, Funnel & Retention Analysis, Wireframing (`Figma`, `Jira`)
+- **Data & Prototyping:** `SQL`, `BigQuery`, `Python (Pandas, NumPy)`, `Streamlit`, `Power BI`, `Tableau`, `Excel`
+- **Operations & Consulting:** Vendor SLA & Cost Auditing (`AAI`), B2B2C Funnel & WhatsApp Workflow Design (`VicharGo Consulting`)
