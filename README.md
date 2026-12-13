@@ -1,4 +1,4 @@
-# Hi, I'm Sarthak Budgujar
+# Hi, I'm Sarthak
 
 **B.Tech @ DTU (2023–2027) | Aspiring Associate Product Manager & Product Analyst**  
 New Delhi, India · `sarthakbudgujar@gmail.com`
